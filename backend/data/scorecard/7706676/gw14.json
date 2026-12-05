@@ -1,0 +1,109 @@
+{
+ "manager_id": 7706676,
+ "gameweek": 14,
+ "recorded_at": "2026-12-05T10:49:40+00:00",
+ "deadline": "2026-12-05T11:00:00Z",
+ "api_version": "2.2.0",
+ "api_commit": "c077084",
+ "expected_points": 55.79,
+ "starting_xi": [
+  {
+   "id": 1,
+   "name": "Raya",
+   "element_type": 1,
+   "xp": 3.54
+  },
+  {
+   "id": 115,
+   "name": "De Cuyper",
+   "element_type": 2,
+   "xp": 5.73
+  },
+  {
+   "id": 4,
+   "name": "Gabriel",
+   "element_type": 2,
+   "xp": 4.89
+  },
+  {
+   "id": 330,
+   "name": "Bogle",
+   "element_type": 2,
+   "xp": 4.57
+  },
+  {
+   "id": 449,
+   "name": "Hall",
+   "element_type": 2,
+   "xp": 4.12
+  },
+  {
+   "id": 124,
+   "name": "Gro\u00df",
+   "element_type": 3,
+   "xp": 5.31
+  },
+  {
+   "id": 68,
+   "name": "Tavernier",
+   "element_type": 3,
+   "xp": 5.22
+  },
+  {
+   "id": 268,
+   "name": "King",
+   "element_type": 3,
+   "xp": 3.72
+  },
+  {
+   "id": 427,
+   "name": "Mbeumo",
+   "element_type": 3,
+   "xp": 3.41
+  },
+  {
+   "id": 411,
+   "name": "Haaland",
+   "element_type": 4,
+   "xp": 5.5
+  },
+  {
+   "id": 166,
+   "name": "N.Jackson",
+   "element_type": 4,
+   "xp": 4.06
+  }
+ ],
+ "bench": [
+  {
+   "id": 572,
+   "name": "Tzolakis",
+   "element_type": 1,
+   "xp": 2.87
+  },
+  {
+   "id": 286,
+   "name": "Belloumi",
+   "element_type": 3,
+   "xp": 3.34
+  },
+  {
+   "id": 138,
+   "name": "Kostoulas",
+   "element_type": 4,
+   "xp": 2.61
+  },
+  {
+   "id": 229,
+   "name": "Tarkowski",
+   "element_type": 2,
+   "xp": 0.0
+  }
+ ],
+ "captain_id": 115,
+ "vice_captain_id": 411,
+ "chip": null,
+ "transfers_in": [],
+ "transfers_out": [],
+ "hits": 0
+}
